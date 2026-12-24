@@ -1,10 +1,6 @@
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=venom&color=7aa2f7&height=220&text=KINE&fontSize=80&fontColor=cdd6f4&animation=fadeIn&desc=Performance%20Engineer%20•%20Minecraft%20Systems%20•%20Networking&descSize=18&descAlignY=68&descColor=a6adc8" width="100%"/>
 
-### 👋 Hey, I'm Kine
-
-I build systems & software.
-
 **Focus areas:** performance & optimization · rendering · backend · networking · anti-cheat
 
 **Learning:** Minecraft x Netcode
