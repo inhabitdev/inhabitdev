@@ -9,18 +9,6 @@ I build systems & software.
 
 **Learning:** Minecraft x Netcode
 
-<br/>
-
-<a href="https://github.com/kinehuh">
-<img src="https://img.shields.io/badge/GitHub-kinehuh-cdd6f4?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
-<a href="#">
-<img src="https://img.shields.io/badge/Discord-@kinehuh-5865F2?style=for-the-badge&logo=discord"/>
-</a>
-<img src="https://img.shields.io/badge/Minecraft-Systems-7aa2f7?style=for-the-badge"/>
-
-<br/><br/>
-
 ### Tech Stack
 
 <table>
